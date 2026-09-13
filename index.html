@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WA FuelWatch Price Map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>Petrol Station Price Map</h1>
+    <p class="sub">Western Australia &middot; FuelWatch retail prices</p>
+  </div>
+  <div class="controls">
+    <label>Fuel
+      <select id="fuel-select"></select>
+    </label>
+    <label>Date
+      <select id="date-select"></select>
+    </label>
+  </div>
+  <div class="stats">
+    <span id="out-of"></span>
+    <span id="cheapest"></span>
+  </div>
+  <div class="legend-wrap">
+    <span>Cheaper</span>
+    <div id="legend"></div>
+    <span>Pricier</span>
+    <span id="range"></span>
+    <span id="mode"></span>
+  </div>
+</header>
+<div id="map"></div>
+<footer>
+  Data: <a href="https://www.fuelwatch.wa.gov.au/" target="_blank" rel="noopener">WA FuelWatch</a>
+  retail prices, Sep 2026 &middot; Base map &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors
+  &middot; Coordinates geocoded from station ADDRESS + suburb via Nominatim (approximate)
+</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="data/data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
